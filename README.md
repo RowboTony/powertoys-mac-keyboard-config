@@ -32,6 +32,16 @@ Provides macOS-style ⌘ shortcuts on Windows while preserving core Windows key 
 - Power menu still accessible via right-click Start
 - Works locally and over remote desktop solutions
 
+## Known Limitations
+
+**Elevated and System Windows:** Remapped shortcuts will not work in elevated (admin) or system windows, including:
+- Windows Settings
+- PowerToys configuration window
+- Task Manager
+- Other apps running with administrator privileges
+
+This is a Windows security feature - PowerToys runs at user-level and cannot inject keystrokes into higher-privileged processes.
+
 ## Windows Shortcuts Overridden
 
 The following default Windows shortcuts are overridden by this configuration:
